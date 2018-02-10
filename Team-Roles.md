@@ -1,6 +1,6 @@
 Mir will be responsible for the graphics/interfaces. 
 
-Mento will be responsible for the game view.
+Wento will be responsible for the game view.
 
 Fatin will be responsible will be responsible for the game model and logic.
 
