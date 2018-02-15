@@ -1,12 +1,12 @@
-Mir will be responsible for the graphics/interfaces. 
+Mir will be responsible for the front end (UI).
 
-Wentao will be responsible for the game view.
+Wentao will be responsible for art and graphics along with UI.
 
-Fatin will be responsible will be responsible for the game model and logic.
+Fatin will be responsible will be responsible for creating and maintaining databases.
 
-Kemo will be responsible for player uses and be able to translate the UI and game logic.
+Kemo will be responsible for linking front and back end.
 
-Floyd will be responsible for assisting with both front and back end. He will help with game view and logic.
+Floyd will be responsible back-end developer.
 
 
 
