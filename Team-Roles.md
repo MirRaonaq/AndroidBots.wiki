@@ -1,4 +1,4 @@
-Mir will be responsible for the front end (UI).
+Mir will be responsible for the front end (UI). He will also review all code pushed into develop and master branches.
 
 Wentao will be responsible for art and graphics along with UI.
 
