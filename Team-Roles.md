@@ -6,7 +6,7 @@ Kemo will be responsible will be responsible for creating and maintaining databa
 
 Fatin will be responsible for linking front and back end.
 
-Floyd will be responsible back-end developer.
+Floyd will be responsible for back-end developing.
 
 
 
