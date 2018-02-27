@@ -4,9 +4,9 @@ Wentao will be responsible for art and graphics along with UI.
 
 Kemo will be responsible will be responsible for creating and maintaining databases.
 
-Fatin will be responsible for linking front and back end.
+Fatin will be responsible for features such as camera, saving and uploading pictures, etc.
 
-Floyd will be responsible for back-end developing.
+Floyd will be responsible for front-end developing.
 
 
 
