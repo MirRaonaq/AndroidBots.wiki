@@ -30,7 +30,7 @@ Android Studio will automatically install all necessary Gradle to run the projec
 
 # **Code Structure**
 
-All frontend code will have .xml for example `activity_main.xml`
+All frontend code will have `.xml` for example `activity_main.xml`
 
 To navigate to  our frontend code:
 
