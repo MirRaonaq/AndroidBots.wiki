@@ -45,13 +45,15 @@ To navigate to  our backend code:
 
 All `activity_main.xml` files have a connected backend java file such as `MainActivity.java`
 
-`activity_main2.xml `is connected to `Main2Activity.java` and so on. 
+`activity_main3.xml` is connected to `Main3Activity.java` and so on. 
 
-We will update the names of the `.xml` and `.java` files for better understanding. However, users will be able to distinguish what each page does by examining the `.xml` file
+Most of the `.xml` and `.java` are labeled appropriately such as `register.xml` & `register.java` is the register page.
+
+If in any case a `.xml` and `.java` is not labeled, it is easy to tell the purpose of the page by checking the design tab of the `.xml` file.
 
 # **Contributing to our Project**
 
-1. Create a new branch from `develop` 
+1. Create a new branch off of `develop` 
 
 2. If you are working on an issue that is not referenced in the issue tab, create a new issue with a clear description and title
 
