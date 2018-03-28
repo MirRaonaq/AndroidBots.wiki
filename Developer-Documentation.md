@@ -37,7 +37,7 @@ To navigate to  our frontend code:
 `app` -> `res` -> `layout`
 
 
-All backend code will have .java for example `MainActivity.java`
+All backend code will have `.java` for example `MainActivity.java`
 
 To navigate to  our backend code:
 
